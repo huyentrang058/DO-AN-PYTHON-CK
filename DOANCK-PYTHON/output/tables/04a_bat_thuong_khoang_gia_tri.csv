@@ -1,0 +1,8 @@
+﻿Cột,Quy tắc hợp lý,Số giá trị vi phạm,Giá trị vi phạm,Cách xử lý
+Exam_Score,0 ≤ Exam_Score ≤ 100,1,101,Kéo về giới hạn hợp lệ
+Attendance,0 ≤ Attendance ≤ 100,0,–,Không cần xử lý
+Previous_Scores,0 ≤ Previous_Scores ≤ 100,0,–,Không cần xử lý
+Hours_Studied,0 ≤ Hours_Studied ≤ 168,0,–,Không cần xử lý
+Sleep_Hours,0 ≤ Sleep_Hours ≤ 24,0,–,Không cần xử lý
+Tutoring_Sessions,0 ≤ Tutoring_Sessions ≤ ,0,–,Không cần xử lý
+Physical_Activity,0 ≤ Physical_Activity ≤ 168,0,–,Không cần xử lý

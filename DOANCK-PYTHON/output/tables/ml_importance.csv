@@ -1,0 +1,20 @@
+﻿Biến,Giảm R² khi xáo trộn,Độ lệch chuẩn,Nhóm
+Attendance,0.7353,0.0214,Hành vi
+Hours_Studied,0.435,0.0148,Hành vi
+Previous_Scores,0.0656,0.0025,Khác
+Access_to_Resources,0.0624,0.0053,Khác
+Parental_Involvement,0.0592,0.0057,Khác
+Tutoring_Sessions,0.0415,0.0057,Hành vi
+Family_Income,0.0223,0.0013,Nhân khẩu học
+Peer_Influence,0.0182,0.0023,Khác
+Motivation_Level,0.0179,0.0018,Khác
+Parental_Education_Level,0.0178,0.002,Nhân khẩu học
+Distance_from_Home,0.0121,0.0025,Nhân khẩu học
+Teacher_Quality,0.0116,0.0026,Khác
+Extracurricular_Activities,0.0059,0.0014,Khác
+Learning_Disabilities,0.0052,0.0004,Khác
+Internet_Access,0.0051,0.0011,Khác
+Physical_Activity,0.0041,0.0011,Hành vi
+School_Type,0.0,0.0,Khác
+Gender,-0.0,0.0,Nhân khẩu học
+Sleep_Hours,-0.0004,0.0004,Hành vi

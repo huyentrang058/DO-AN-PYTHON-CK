@@ -1,0 +1,13 @@
+pandas
+numpy
+matplotlib
+seaborn
+scipy
+scikit-learn
+joblib
+streamlit
+python-docx
+openpyxl
+python-pptx
+pillow
+# tùy chọn: kagglehub (tải dữ liệu tự động)

@@ -1,0 +1,14 @@
+﻿Cột,Phân bố các giá trị
+Parental_Involvement,Low: 20.2%; Medium: 50.9%; High: 28.9%
+Access_to_Resources,Low: 19.9%; Medium: 50.2%; High: 29.9%
+Extracurricular_Activities,No: 40.4%; Yes: 59.6%
+Motivation_Level,Low: 29.3%; Medium: 50.7%; High: 20.0%
+Internet_Access,No: 7.6%; Yes: 92.4%
+Family_Income,Low: 40.4%; Medium: 40.4%; High: 19.2%
+Teacher_Quality,Low: 9.9%; Medium: 60.6%; High: 29.5%
+School_Type,Public: 69.6%; Private: 30.4%
+Peer_Influence,Negative: 20.8%; Neutral: 39.2%; Positive: 39.9%
+Learning_Disabilities,No: 89.5%; Yes: 10.5%
+Parental_Education_Level,High School: 50.1%; College: 30.1%; Postgraduate: 19.8%
+Distance_from_Home,Near: 59.8%; Moderate: 30.2%; Far: 10.0%
+Gender,Male: 57.7%; Female: 42.3%

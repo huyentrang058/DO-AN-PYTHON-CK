@@ -1,0 +1,24 @@
+{
+  "score": "Điểm thi cuối kỳ có trung bình 67.24, trung vị 67.00, độ lệch chuẩn 3.89, nằm trong khoảng 55 – 100. Phân phối lệch phải (đa số sinh viên có điểm ở mức thấp đến trung bình, ít sinh viên đạt điểm rất cao) với hệ số skewness = 1.64.",
+  "missing": "Bộ dữ liệu có 235 ô bị thiếu, tập trung ở 3 cột: Parental_Education_Level (90 ô, 1.36%), Teacher_Quality (78 ô, 1.18%) và Distance_from_Home (67 ô, 1.01%). Có 229 dòng (3.47%) chứa ít nhất một ô thiếu. Tỷ lệ thiếu ở mọi cột đều dưới 5%, nên nhóm chọn điền giá trị thay vì xóa dòng để không làm mất thông tin của các sinh viên còn lại. Biến số được điền bằng trung vị (ít bị ảnh hưởng bởi ngoại lai), biến phân loại được điền bằng giá trị xuất hiện nhiều nhất (mode).",
+  "dup": "Không phát hiện dòng nào bị trùng lặp hoàn toàn nên giữ nguyên toàn bộ số dòng.",
+  "range": "Kiểm tra theo khoảng giá trị hợp lý phát hiện bất thường ở: Exam_Score (1 giá trị, gồm 101). Các giá trị vượt thang điểm 0–100 được kéo về giới hạn hợp lệ, các giá trị vô lý khác được đặt thiếu và điền theo quy tắc ở mục trên.",
+  "iqr": "Theo quy tắc IQR, ngoại lai xuất hiện ở: Tutoring_Sessions (430 giá trị, 6.51%), Exam_Score (104 giá trị, 1.57%) và Hours_Studied (43 giá trị, 0.65%). Các giá trị này nằm trong khoảng hợp lý về mặt thực tế nên được giữ lại vì đại diện cho những sinh viên có hành vi hoặc kết quả đặc biệt, và cần có mặt trong dữ liệu để mô hình học được cả các trường hợp cực đoan.",
+  "rank": "Ba yếu tố có liên hệ mạnh nhất với điểm thi là Attendance (hành vi, độ mạnh 0.58), Hours_Studied (hành vi, độ mạnh 0.45) và Previous_Scores (khác, độ mạnh 0.17).",
+  "group": "Độ mạnh trung bình của nhóm yếu tố hành vi là 0.246, mạnh hơn nhóm nhân khẩu học (0.073). Điều này cho thấy những yếu tố sinh viên có thể tự điều chỉnh có vai trò đáng kể, phù hợp với hướng gợi ý lộ trình cải thiện của đề tài.",
+  "beh_top": "Trong nhóm hành vi, yếu tố có liên hệ mạnh nhất là Attendance (độ mạnh 0.58); yếu tố yếu nhất là Sleep_Hours (độ mạnh 0.02).",
+  "slopes": [
+    "Hours_Studied: r = 0.45, cùng chiều, tăng 1 đơn vị tương ứng thay đổi trung bình +0.289 điểm",
+    "Attendance: r = 0.58, cùng chiều, tăng 1 đơn vị tương ứng thay đổi trung bình +0.196 điểm",
+    "Sleep_Hours: r = -0.02, gần như không có liên hệ tuyến tính với điểm thi (tăng 1 đơn vị chỉ thay đổi trung bình -0.045 điểm)",
+    "Tutoring_Sessions: r = 0.16, cùng chiều, tăng 1 đơn vị tương ứng thay đổi trung bình +0.495 điểm",
+    "Physical_Activity: r = 0.03, gần như không có liên hệ tuyến tính với điểm thi (tăng 1 đơn vị chỉ thay đổi trung bình +0.105 điểm)",
+    "Previous_Scores: r = 0.18, cùng chiều, tăng 1 đơn vị tương ứng thay đổi trung bình +0.047 điểm"
+  ],
+  "cats": [
+    "Access_to_Resources: Low (66.20) → Medium (67.13) → High (68.09); chênh lệch lớn nhất 1.89 điểm",
+    "Parental_Involvement: Low (66.36) → Medium (67.10) → High (68.09); chênh lệch lớn nhất 1.74 điểm",
+    "Parental_Education_Level: High School (66.90) → College (67.32) → Postgraduate (67.97); chênh lệch lớn nhất 1.07 điểm"
+  ],
+  "multi": "Cặp biến đầu vào có tương quan cao nhất là Hours_Studied và Previous_Scores (|r| = 0.02). Mức này thấp, không đáng lo ngại về hiện tượng đa cộng tuyến khi huấn luyện mô hình."
+}

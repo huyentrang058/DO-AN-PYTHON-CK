@@ -1,0 +1,62 @@
+[
+ {
+  "file": "eda_01_phan_bo_diem.png",
+  "kind": "Histogram",
+  "title": "Phân bố điểm thi cuối kỳ",
+  "comment": "Điểm tập trung quanh mức 67 (trung bình 67.24, độ lệch chuẩn 3.89), skewness = 1.64 nên phân phối lệch phải. Khoảng điểm từ 55 đến 100."
+ },
+ {
+  "file": "eda_02_du_lieu_thieu.png",
+  "kind": "Bar",
+  "title": "Dữ liệu thiếu theo cột",
+  "comment": "Tổng cộng 235 ô bị thiếu (229 dòng, 3.5% số dòng), tập trung ở 3 cột. Tỷ lệ thiếu thấp nên được điền giá trị thay vì xóa dòng."
+ },
+ {
+  "file": "eda_03_ngoai_lai.png",
+  "kind": "Bar",
+  "title": "Tỷ lệ ngoại lai theo biến",
+  "comment": "Biến có nhiều ngoại lai nhất là Tutoring_Sessions (6.51%); các biến còn lại có tỷ lệ ngoại lai thấp hơn. Ngoại lai đều nằm trong khoảng hợp lý nên được giữ lại."
+ },
+ {
+  "file": "eda_04_box_Access_to_Resources.png",
+  "kind": "Boxplot",
+  "title": "Điểm thi theo Access_to_Resources",
+  "comment": "Điểm trung bình cao nhất ở nhóm High (68.09) và thấp nhất ở nhóm Low (66.20), chênh lệch 1.89 điểm; mức chênh này cho biết biến phân loại tác động đến điểm mạnh hay yếu."
+ },
+ {
+  "file": "eda_05_box_Parental_Involvement.png",
+  "kind": "Boxplot",
+  "title": "Điểm thi theo Parental_Involvement",
+  "comment": "Điểm trung bình cao nhất ở nhóm High (68.09) và thấp nhất ở nhóm Low (66.36), chênh lệch 1.74 điểm; mức chênh này cho biết biến phân loại tác động đến điểm mạnh hay yếu."
+ },
+ {
+  "file": "eda_06_scatter_Attendance.png",
+  "kind": "Scatter",
+  "title": "Quan hệ giữa Attendance và điểm thi",
+  "comment": "Hai biến có tương quan dương (r = 0.58); mỗi % tăng thêm tương ứng điểm thay đổi trung bình +0.196. Mối liên hệ này khá rõ."
+ },
+ {
+  "file": "eda_07_scatter_Hours_Studied.png",
+  "kind": "Scatter",
+  "title": "Quan hệ giữa Hours_Studied và điểm thi",
+  "comment": "Hai biến có tương quan dương (r = 0.45); mỗi giờ tăng thêm tương ứng điểm thay đổi trung bình +0.289. Mối liên hệ này khá rõ."
+ },
+ {
+  "file": "eda_08_heatmap_tuong_quan.png",
+  "kind": "Heatmap",
+  "title": "Ma trận tương quan giữa các biến số",
+  "comment": "Biến số tương quan mạnh nhất với điểm thi là Attendance (|r| = 0.58), tiếp theo là Hours_Studied (0.45). Cặp biến đầu vào tương quan cao nhất chỉ đạt |r| = 0.02, nên không đáng lo về đa cộng tuyến."
+ },
+ {
+  "file": "eda_09_xep_hang_yeu_to.png",
+  "kind": "Bar",
+  "title": "Xếp hạng mức độ ảnh hưởng",
+  "comment": "Ba yếu tố mạnh nhất là Attendance, Hours_Studied, Previous_Scores. Độ mạnh trung bình của nhóm hành vi là 0.246, của nhóm nhân khẩu học là 0.073."
+ },
+ {
+  "file": "eda_10_line_Attendance.png",
+  "kind": "Line",
+  "title": "Điểm trung bình theo mức Attendance",
+  "comment": "Điểm trung bình thay đổi +6.99 khi Attendance chuyển từ nhóm thấp nhất sang nhóm cao nhất, và đường biểu diễn đi lên gần như đều qua các nhóm."
+ }
+]

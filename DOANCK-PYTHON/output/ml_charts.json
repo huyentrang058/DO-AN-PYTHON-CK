@@ -1,0 +1,50 @@
+[
+ {
+  "file": "ml_01_thuc_te_vs_du_doan.png",
+  "kind": "Scatter",
+  "title": "Điểm thực tế so với điểm dự đoán",
+  "comment": "Các điểm tập trung quanh đường dự đoán hoàn hảo (R² = 0.75, MAE = 0.66 điểm). Sai số trung bình ở 10% điểm thấp nhất là 0.72, ở 10% điểm cao nhất là 1.73, so với 0.66 chung."
+ },
+ {
+  "file": "ml_02_phan_bo_sai_so.png",
+  "kind": "Histogram",
+  "title": "Phân bố sai số dự đoán",
+  "comment": "Sai số có dạng gần đối xứng quanh 0 (trung bình -0.05, độ lệch chuẩn 1.88 điểm). Có 99% sinh viên được dự đoán lệch không quá 3 điểm."
+ },
+ {
+  "file": "ml_03_sai_so_theo_du_doan.png",
+  "kind": "Scatter",
+  "title": "Sai số theo điểm dự đoán",
+  "comment": "Hệ số tương quan giữa điểm dự đoán và sai số là 0.04, tức không thấy xu hướng sai lệch có hệ thống; các điểm trải đều hai phía đường 0."
+ },
+ {
+  "file": "ml_04_do_quan_trong_bien.png",
+  "kind": "Bar",
+  "title": "Mức quan trọng của các biến",
+  "comment": "Ba biến quan trọng nhất là Attendance, Hours_Studied, Previous_Scores, cùng chiếm khoảng 81% tổng mức quan trọng. Điều này cho thấy mô hình dựa chủ yếu vào một vài yếu tố then chốt."
+ },
+ {
+  "file": "ml_05_kiem_dinh_cheo.png",
+  "kind": "Bar",
+  "title": "Kiểm định chéo 5 lần",
+  "comment": "R² dao động từ 0.644 đến 0.749 (độ lệch chuẩn 0.035), cho thấy kết quả ổn định, không phụ thuộc cách chia dữ liệu."
+ },
+ {
+  "file": "ml_06_duong_hoc.png",
+  "kind": "Line",
+  "title": "Đường học của mô hình",
+  "comment": "Khoảng cách giữa R² huấn luyện và kiểm định ở cỡ mẫu lớn nhất là 0.098; R² kiểm định vẫn còn tăng nhẹ khi thêm dữ liệu."
+ },
+ {
+  "file": "ml_07_sai_so_theo_nhom_diem.png",
+  "kind": "Boxplot",
+  "title": "Sai số tuyệt đối theo nhóm điểm",
+  "comment": "Nhóm có sai số trung bình lớn nhất là Cao nhất (Q4) (1.28 điểm) và nhỏ nhất là TB–cao (Q3) (0.45 điểm). Mô hình dự đoán chính xác nhất ở những sinh viên có điểm gần mức trung bình."
+ },
+ {
+  "file": "ml_08_phan_bo_thuc_te_du_doan.png",
+  "kind": "Histogram",
+  "title": "Phân bố điểm thực tế và dự đoán",
+  "comment": "Độ lệch chuẩn của điểm dự đoán (3.19) nhỏ hơn điểm thực tế (3.76), nghĩa là mô hình có xu hướng kéo dự đoán về gần mức trung bình và ít bắt được các điểm quá cao hoặc quá thấp."
+ }
+]

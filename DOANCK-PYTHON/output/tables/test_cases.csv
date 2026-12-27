@@ -1,0 +1,16 @@
+﻿Mã,Nội dung kiểm thử,Kết quả mong đợi,Kết quả thực tế,Đánh giá
+TC1,Chạy thuật toán trên 6 hồ sơ mẫu (điểm mục tiêu = điểm dự đoán + 3),"Mỗi hồ sơ trả về phương án, không phát sinh lỗi",18 phương án cho 6 hồ sơ,Đạt
+TC2,Mọi phương án đạt điểm mục tiêu theo dự đoán của mô hình,Điểm sau thay đổi ≥ điểm mục tiêu,Tất cả đạt,Đạt
+TC3,Thuộc tính nhân khẩu học và các yếu tố khác không bị thay đổi,Giữ nguyên 100%,Giữ nguyên,Đạt
+TC4,Số thói quen thay đổi mỗi phương án,≤ 2,Tối đa 2,Đạt
+TC5,"Giá trị đề xuất nằm trong giới hạn khả thi (miền dữ liệu, mức tăng tối đa, khoảng giờ ngủ 6–9)",Không vượt giới hạn,Tất cả khả thi,Đạt
+TC6,Các phương án xếp theo công sức tăng dần,PA1 ≤ PA2 ≤ PA3,Đúng thứ tự,Đạt
+TC7,Điểm mục tiêu thấp hơn điểm hiện tại,"Trạng thái 'achieved', không có phương án","Trạng thái 'achieved', 0 phương án",Đạt
+TC8,Điểm mục tiêu 100 với hồ sơ điểm thấp (có thể không khả thi),Không lỗi; trả về thông báo hoặc ít phương án,"Trạng thái 'none', 0 phương án",Đạt
+TC9,Cố tình thay đổi thu nhập gia đình qua with_changes(),Báo lỗi ProfileError,Báo lỗi ProfileError,Đạt
+TC10,Nhập giá trị phân loại không hợp lệ (Family_Income='Rich'),Báo lỗi ProfileError,Báo lỗi ProfileError,Đạt
+TC11,Kịch bản 1 (Anh Anh): mục tiêu khả thi (70 điểm) trên hồ sơ mẫu,"Có phương án, mọi phương án đạt mục tiêu","Trạng thái 'ok', 3 phương án",Đạt
+TC12,Kịch bản 2 (Anh Anh): mục tiêu quá cao (100 điểm),"Không lỗi, thông báo không khả thi, không có phương án","Trạng thái 'none', 0 phương án",Đạt
+TC13,Kịch bản 3 (Anh Anh): đã đạt mục tiêu (thấp hơn điểm hiện tại),"Trạng thái 'achieved', không có phương án","Trạng thái 'achieved', 0 phương án",Đạt
+TC14,"Mức tăng mỗi thói quen không vượt giới hạn thực tế (+10 giờ học, +20% chuyên cần, +4 buổi phụ đạo, +3 giờ vận động)",Không phương án nào vượt,Tất cả trong giới hạn,Đạt
+TC15,Không phương án nào khuyên giảm giờ ngủ (kể cả khi mô hình cho điểm cao hơn),Giờ ngủ chỉ tăng hoặc kéo về tối đa 9 giờ,Không có phương án nào giảm giờ ngủ,Đạt

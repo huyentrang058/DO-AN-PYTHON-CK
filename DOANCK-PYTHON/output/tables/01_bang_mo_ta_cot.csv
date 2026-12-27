@@ -1,0 +1,21 @@
+﻿STT,Tên cột,Ý nghĩa,Nhóm,Kiểu dữ liệu,Loại biến,Số giá trị khác nhau,Khoảng giá trị / Các giá trị
+1,Hours_Studied,Số giờ tự học mỗi tuần,Hành vi,int64,Số,41,1 – 44
+2,Attendance,Tỷ lệ chuyên cần (% buổi học tham dự),Hành vi,int64,Số,41,60 – 100
+3,Parental_Involvement,"Mức độ quan tâm, tham gia của phụ huynh",Khác,str,Phân loại,3,"High, Low, Medium"
+4,Access_to_Resources,"Mức độ tiếp cận tài liệu, nguồn học tập",Khác,str,Phân loại,3,"High, Low, Medium"
+5,Extracurricular_Activities,Có tham gia hoạt động ngoại khóa,Khác,str,Phân loại,2,"No, Yes"
+6,Sleep_Hours,Số giờ ngủ trung bình mỗi đêm,Hành vi,int64,Số,7,4 – 10
+7,Previous_Scores,Điểm các kỳ thi trước,Khác,int64,Số,51,50 – 100
+8,Motivation_Level,Mức độ động lực học tập,Khác,str,Phân loại,3,"High, Low, Medium"
+9,Internet_Access,Có truy cập Internet,Khác,str,Phân loại,2,"No, Yes"
+10,Tutoring_Sessions,Số buổi học phụ đạo mỗi tháng,Hành vi,int64,Số,9,0 – 8
+11,Family_Income,Mức thu nhập gia đình,Nhân khẩu học,str,Phân loại,3,"High, Low, Medium"
+12,Teacher_Quality,Chất lượng giáo viên,Khác,str,Phân loại,3,"High, Low, Medium"
+13,School_Type,Loại trường (công lập/tư thục),Khác,str,Phân loại,2,"Private, Public"
+14,Peer_Influence,Ảnh hưởng của bạn bè,Khác,str,Phân loại,3,"Negative, Neutral, Positive"
+15,Physical_Activity,Số giờ vận động thể chất mỗi tuần,Hành vi,int64,Số,7,0 – 6
+16,Learning_Disabilities,Có khó khăn trong học tập,Khác,str,Phân loại,2,"No, Yes"
+17,Parental_Education_Level,Trình độ học vấn của phụ huynh,Nhân khẩu học,str,Phân loại,3,"College, High School, Postgraduate"
+18,Distance_from_Home,Khoảng cách từ nhà đến trường,Nhân khẩu học,str,Phân loại,3,"Far, Moderate, Near"
+19,Gender,Giới tính,Nhân khẩu học,str,Phân loại,2,"Female, Male"
+20,Exam_Score,Điểm thi cuối kỳ (biến mục tiêu),Mục tiêu,int64,Số,45,55 – 101

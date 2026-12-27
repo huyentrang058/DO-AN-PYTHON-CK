@@ -1,0 +1,20 @@
+﻿Hạng,Biến,Nhóm,Loại,Độ mạnh,Chiều tác động,Chi tiết,p-value,Mức liên hệ,"Ý nghĩa thống kê (α=0,05)",Ý nghĩa
+1,Attendance,Hành vi,Số,0.581,Cùng chiều,r = 0.581; Spearman = 0.672,< 0.001,Mạnh,Có,Tỷ lệ chuyên cần (% buổi học tham dự)
+2,Hours_Studied,Hành vi,Số,0.446,Cùng chiều,r = 0.446; Spearman = 0.481,< 0.001,Trung bình,Có,Số giờ tự học mỗi tuần
+3,Previous_Scores,Khác,Số,0.175,Cùng chiều,r = 0.175; Spearman = 0.192,< 0.001,Yếu,Có,Điểm các kỳ thi trước
+4,Access_to_Resources,Khác,Phân loại,0.17,–,η = 0.170; F = 98.1; chênh lệch TB giữa các nhóm = 1.89 điểm,< 0.001,Yếu,Có,"Mức độ tiếp cận tài liệu, nguồn học tập"
+5,Parental_Involvement,Khác,Phân loại,0.158,–,η = 0.158; F = 84.6; chênh lệch TB giữa các nhóm = 1.74 điểm,< 0.001,Yếu,Có,"Mức độ quan tâm, tham gia của phụ huynh"
+6,Tutoring_Sessions,Hành vi,Số,0.156,Cùng chiều,r = 0.156; Spearman = 0.164,< 0.001,Yếu,Có,Số buổi học phụ đạo mỗi tháng
+7,Parental_Education_Level,Nhân khẩu học,Phân loại,0.105,–,η = 0.105; F = 36.6; chênh lệch TB giữa các nhóm = 1.07 điểm,< 0.001,Yếu,Có,Trình độ học vấn của phụ huynh
+8,Peer_Influence,Khác,Phân loại,0.101,–,η = 0.101; F = 34.0; chênh lệch TB giữa các nhóm = 1.06 điểm,< 0.001,Yếu,Có,Ảnh hưởng của bạn bè
+9,Family_Income,Nhân khẩu học,Phân loại,0.095,–,η = 0.095; F = 29.8; chênh lệch TB giữa các nhóm = 0.99 điểm,< 0.001,Rất yếu,Có,Mức thu nhập gia đình
+10,Distance_from_Home,Nhân khẩu học,Phân loại,0.089,–,η = 0.089; F = 26.4; chênh lệch TB giữa các nhóm = 1.04 điểm,< 0.001,Rất yếu,Có,Khoảng cách từ nhà đến trường
+11,Motivation_Level,Khác,Phân loại,0.088,–,η = 0.088; F = 25.8; chênh lệch TB giữa các nhóm = 0.95 điểm,< 0.001,Rất yếu,Có,Mức độ động lực học tập
+12,Learning_Disabilities,Khác,Phân loại,0.085,–,η = 0.085; F = 48.2; chênh lệch TB giữa các nhóm = 1.08 điểm,< 0.001,Rất yếu,Có,Có khó khăn trong học tập
+13,Teacher_Quality,Khác,Phân loại,0.078,–,η = 0.078; F = 20.1; chênh lệch TB giữa các nhóm = 0.92 điểm,< 0.001,Rất yếu,Có,Chất lượng giáo viên
+14,Extracurricular_Activities,Khác,Phân loại,0.064,–,η = 0.064; F = 27.5; chênh lệch TB giữa các nhóm = 0.51 điểm,< 0.001,Rất yếu,Có,Có tham gia hoạt động ngoại khóa
+15,Internet_Access,Khác,Phân loại,0.052,–,η = 0.052; F = 17.7; chênh lệch TB giữa các nhóm = 0.76 điểm,< 0.001,Rất yếu,Có,Có truy cập Internet
+16,Physical_Activity,Hành vi,Số,0.028,Cùng chiều,r = 0.028; Spearman = 0.029,0.024,Rất yếu,Có,Số giờ vận động thể chất mỗi tuần
+17,Sleep_Hours,Hành vi,Số,0.017,Ngược chiều,r = -0.017; Spearman = -0.008,0.167,Rất yếu,Không,Số giờ ngủ trung bình mỗi đêm
+18,School_Type,Khác,Phân loại,0.009,–,η = 0.009; F = 0.5; chênh lệch TB giữa các nhóm = 0.08 điểm,0.471,Rất yếu,Không,Loại trường (công lập/tư thục)
+19,Gender,Nhân khẩu học,Phân loại,0.002,–,η = 0.002; F = 0.0; chênh lệch TB giữa các nhóm = 0.02 điểm,0.872,Rất yếu,Không,Giới tính

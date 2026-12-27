@@ -1,0 +1,4 @@
+﻿Cột,Loại biến,Số ô được điền,Phương pháp,Giá trị điền
+Teacher_Quality,Phân loại,78,Yếu vị (mode),Medium
+Parental_Education_Level,Phân loại,90,Yếu vị (mode),High School
+Distance_from_Home,Phân loại,67,Yếu vị (mode),Near
